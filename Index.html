@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAMB Physics Quiz - 30 Questions</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f7f7f7; margin: 20px; line-height: 1.6; }
+        h1 { text-align: center; color: #333; }
+        .container { max-width: 800px; margin: auto; }
+        .question { background: #fff; padding: 15px 20px; margin: 15px 0; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+        .options label { display: block; margin: 8px 0; cursor: pointer; }
+        button { display: block; margin: 30px auto; padding: 12px 30px; font-size: 18px; background: #007BFF; color: #fff; border: none; border-radius: 6px; cursor: pointer; transition: background 0.3s; }
+        button:hover { background: #0056b3; }
+        #result { text-align: center; font-size: 22px; font-weight: bold; color: #333; margin: 30px 0; padding: 20px; background: #fff; border-radius: 8px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>JAMB Physics Practice Quiz</h1>
+    <form id="quizForm">
+
+        <div class="question">
+            <p><strong>1. A car accelerates uniformly from rest to 36 m/s in 10 s. What is its acceleration?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q1" value="A"> A) 3.6 m/s²</label>
+                <label><input type="radio" name="q1" value="B"> B) 2.5 m/s²</label>
+                <label><input type="radio" name="q1" value="C"> C) 6 m/s²</label>
+                <label><input type="radio" name="q1" value="D"> D) 1.8 m/s²</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>2. A ball is thrown vertically upward with a velocity of 20 m/s. Time to reach max height? (g = 10 m/s²)</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q2" value="A"> A) 1 s</label>
+                <label><input type="radio" name="q2" value="B"> B) 2 s</label>
+                <label><input type="radio" name="q2" value="C"> C) 3 s</label>
+                <label><input type="radio" name="q2" value="D"> D) 4 s</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>3. A 5 kg object is moving at 4 m/s. Calculate its kinetic energy.</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q3" value="A"> A) 20 J</label>
+                <label><input type="radio" name="q3" value="B"> B) 40 J</label>
+                <label><input type="radio" name="q3" value="C"> C) 50 J</label>
+                <label><input type="radio" name="q3" value="D"> D) 80 J</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>4. Force of 10 N on 2 kg mass for 3 s. Change in momentum?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q4" value="A"> A) 10 kg·m/s</label>
+                <label><input type="radio" name="q4" value="B"> B) 20 kg·m/s</label>
+                <label><input type="radio" name="q4" value="C"> C) 30 kg·m/s</label>
+                <label><input type="radio" name="q4" value="D"> D) 60 kg·m/s</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>5. 50 N applied to 10 kg box on frictionless surface. Acceleration?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q5" value="A"> A) 2 m/s²</label>
+                <label><input type="radio" name="q5" value="B"> B) 5 m/s²</label>
+                <label><input type="radio" name="q5" value="C"> C) 10 m/s²</label>
+                <label><input type="radio" name="q5" value="D"> D) 0.2 m/s²</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>6. Two blocks 3 kg and 5 kg pulled with 16 N. Acceleration?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q6" value="A"> A) 1 m/s²</label>
+                <label><input type="radio" name="q6" value="B"> B) 2 m/s²</label>
+                <label><input type="radio" name="q6" value="C"> C) 4 m/s²</label>
+                <label><input type="radio" name="q6" value="D"> D) 3 m/s²</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>7. Mass 2 kg lifted 5 m. Work done against gravity? (g = 10 m/s²)</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q7" value="A"> A) 10 J</label>
+                <label><input type="radio" name="q7" value="B"> B) 20 J</label>
+                <label><input type="radio" name="q7" value="C"> C) 50 J</label>
+                <label><input type="radio" name="q7" value="D"> D) 100 J</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>8. Motor does 600 J in 10 s. Power?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q8" value="A"> A) 60 W</label>
+                <label><input type="radio" name="q8" value="B"> B) 600 W</label>
+                <label><input type="radio" name="q8" value="C"> C) 6 W</label>
+                <label><input type="radio" name="q8" value="D"> D) 10 W</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>9. Spring 200 N/m stretched 0.1 m. Potential energy?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q9" value="A"> A) 1 J</label>
+                <label><input type="radio" name="q9" value="B"> B) 2 J</label>
+                <label><input type="radio" name="q9" value="C"> C) 5 J</label>
+                <label><input type="radio" name="q9" value="D"> D) 10 J</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>10. Wave frequency 50 Hz, wavelength 2 m. Speed?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q10" value="A"> A) 25 m/s</label>
+                <label><input type="radio" name="q10" value="B"> B) 100 m/s</label>
+                <label><input type="radio" name="q10" value="C"> C) 50 m/s</label>
+                <label><input type="radio" name="q10" value="D"> D) 75 m/s</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>11. Which of the following is a scalar quantity?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q11" value="A"> A) Velocity</label>
+                <label><input type="radio" name="q11" value="B"> B) Acceleration</label>
+                <label><input type="radio" name="q11" value="C) Power"> C) Power</label>
+                <label><input type="radio" name="q11" value="D"> D) Displacement</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>12. The temperature at which the water vapor in the air is just sufficient to saturate it is?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q12" value="A"> A) Boiling point</label>
+                <label><input type="radio" name="q12" value="B"> B) Dew point</label>
+                <label><input type="radio" name="q12" value="C"> C) Relative humidity</label>
+                <label><input type="radio" name="q12" value="D"> D) Critical temperature</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>13. A convex mirror is mostly used as a?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q13" value="A"> A) Magnifying glass</label>
+                <label><input type="radio" name="q13" value="B"> B) Dentist mirror</label>
+                <label><input type="radio" name="q13" value="C"> C) Driving mirror</label>
+                <label><input type="radio" name="q13" value="D"> D) Solar furnace collector</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>14. Calculate the current in a circuit if 120 C of charge flows for 2 minutes.</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q14" value="A"> A) 1 A</label>
+                <label><input type="radio" name="q14" value="B"> B) 60 A</label>
+                <label><input type="radio" name="q14" value="C"> C) 240 A</label>
+                <label><input type="radio" name="q14" value="D"> D) 0.5 A</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>15. Which part of the electromagnetic spectrum has the longest wavelength?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q15" value="A"> A) X-rays</label>
+                <label><input type="radio" name="q15" value="B"> B) Ultraviolet</label>
+                <label><input type="radio" name="q15" value="C"> C) Radio waves</label>
+                <label><input type="radio" name="q15" value="D"> D) Gamma rays</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>16. The SI unit of magnetic flux density is?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q16" value="A"> A) Weber</label>
+                <label><input type="radio" name="q16" value="B"> B) Tesla</label>
+                <label><input type="radio" name="q16" value="C"> C) Henry</label>
+                <label><input type="radio" name="q16" value="D"> D) Farad</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>17. An object is placed 10 cm in front of a concave mirror of focal length 15 cm. The image is?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q17" value="A"> A) Real and inverted</label>
+                <label><input type="radio" name="q17" value="B"> B) Real and erect</label>
+                <label><input type="radio" name="q17" value="C"> C) Virtual and erect</label>
+                <label><input type="radio" name="q17" value="D"> D) Virtual and inverted</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>18. Which of the following is used to measure relative humidity?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q18" value="A"> A) Hydrometer</label>
+                <label><input type="radio" name="q18" value="B"> B) Hygrometer</label>
+                <label><input type="radio" name="q18" value="C"> C) Barometer</label>
+                <label><input type="radio" name="q18" value="D"> D) Anemometer</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>19. If the pressure of a gas is doubled at constant temperature, its volume is?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q19" value="A"> A) Doubled</label>
+                <label><input type="radio" name="q19" value="B"> B) Quadrupled</label>
+                <label><input type="radio" name="q19" value="C"> C) Halved</label>
+                <label><input type="radio" name="q19" value="D"> D) Unchanged</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>20. The phenomenon where light bends as it passes from one medium to another is?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q20" value="A"> A) Reflection</label>
+                <label><input type="radio" name="q20" value="B"> B) Diffraction</label>
+                <label><input type="radio" name="q20" value="C"> C) Refraction</label>
+                <label><input type="radio" name="q20" value="D"> D) Polarization</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>21. A 60W bulb is used for 5 hours. How much energy is consumed in Joules?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q21" value="A"> A) 300 J</label>
+                <label><input type="radio" name="q21" value="B"> B) 18,000 J</label>
+                <label><input type="radio" name="q21" value="C"> C) 1,080,000 J</label>
+                <label><input type="radio" name="q21" value="D"> D) 3,600 J</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>22. The half-life of a radioactive element is 10 days. What fraction remains after 30 days?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q22" value="A"> A) 1/2</label>
+                <label><input type="radio" name="q22" value="B"> B) 1/4</label>
+                <label><input type="radio" name="q22" value="C"> C) 1/8</label>
+                <label><input type="radio" name="q22" value="D"> D) 1/16</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>23. Sound waves cannot travel through?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q23" value="A"> A) Water</label>
+                <label><input type="radio" name="q23" value="B"> B) Steel</label>
+                <label><input type="radio" name="q23" value="C"> C) Air</label>
+                <label><input type="radio" name="q23" value="D"> D) Vacuum</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>24. The resistance of a wire is 5 ohms. If its length is doubled, its resistance becomes?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q24" value="A"> A) 2.5 ohms</label>
+                <label><input type="radio" name="q24" value="B"> B) 10 ohms</label>
+                <label><input type="radio" name="q24" value="C"> C) 20 ohms</label>
+                <label><input type="radio" name="q24" value="D"> D) 5 ohms</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>25. Which instrument is used to compare the e.m.f of two cells?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q25" value="A"> A) Voltmeter</label>
+                <label><input type="radio" name="q25" value="B"> B) Ammeter</label>
+                <label><input type="radio" name="q25" value="C"> C) Potentiometer</label>
+                <label><input type="radio" name="q25" value="D"> D) Galvanometer</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>26. Total internal reflection occurs when light moves from?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q26" value="A"> A) Air to water</label>
+                <label><input type="radio" name="q26" value="B"> B) Water to glass</label>
+                <label><input type="radio" name="q26" value="C"> C) Glass to air</label>
+                <label><input type="radio" name="q26" value="D"> D) Vacuum to air</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>27. An example of a non-renewable energy source is?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q27" value="A"> A) Solar</label>
+                <label><input type="radio" name="q27" value="B"> B) Wind</label>
+                <label><input type="radio" name="q27" value="C"> C) Natural Gas</label>
+                <label><input type="radio" name="q27" value="D"> D) Tides</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>28. The process of adding impurities to a semiconductor is called?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q28" value="A"> A) Doping</label>
+                <label><input type="radio" name="q28" value="B"> B) Induction</label>
+                <label><input type="radio" name="q28" value="C"> C) Rectification</label>
+                <label><input type="radio" name="q28" value="D"> D) Emission</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>29. Which of these is a first-class lever?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q29" value="A"> A) Nutcracker</label>
+                <label><input type="radio" name="q29" value="B"> B) Wheelbarrow</label>
+                <label><input type="radio" name="q29" value="C"> C) Scissors</label>
+                <label><input type="radio" name="q29" value="D"> D) Fishing rod</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>30. What is the value of the charge on an electron?</strong></p>
+            <div class="options">
+                <label><input type="radio" name="q30" value="A"> A) 1.6 x 10^-19 C</label>
+                <label><input type="radio" name="q30" value="B"> B) 9.1 x 10^-31 C</label>
+                <label><input type="radio" name="q30" value="C"> C) 6.6 x 10^-34 C</label>
+                <label><input type="radio" name="q30" value="D"> D) 3.0 x 10^8 C</label>
+            </div>
+        </div>
+
+        <button type="button" onclick="calculateScore()">Submit Quiz</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    const answers = {
+        q1: "A", q2: "B", q3: "B", q4: "C", q5: "B",
+        q6: "B", q7: "D", q8: "A", q9: "A", q10: "B",
+        q11: "C", q12: "B", q13: "C", q14: "A", q15: "C",
+        q16: "B", q17: "C", q18: "B", q19: "C", q20: "C",
+        q21: "C", q22: "C", q23: "D", q24: "B", q25: "C",
+        q26: "C", q27: "C", q28: "A", q29: "C", q30: "A"
+    };
+
+    function calculateScore() {
+        let score = 0;
+        let totalQuestions = Object.keys(answers).length;
+        
+        for (let key in answers) {
+            const userAnswer = document.querySelector(`input[name="${key}"]:checked`);
+            if (userAnswer && userAnswer.value === answers[key]) {
+                score++;
+            }
+        }
+
+        const percentage = (score / totalQuestions) * 100;
+        const resultDiv = document.getElementById("result");
+        resultDiv.style.display = "block";
+        resultDiv.innerHTML = `Your Score: ${score} / ${totalQuestions} (${percentage.toFixed(2)}%)`;
+        
+        // Scroll to result
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
